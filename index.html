@@ -78,9 +78,7 @@ tailwind.config = {
                 <nav class="hidden md:flex items-center space-x-8" id="desktop-menu">
                     <a href="#home" class="text-foreground hover:text-primary transition-colors">Accueil</a>
                     <a href="#skills" class="text-foreground hover:text-primary transition-colors">Compétences</a>
-                    <a href="#experience" class="text-foreground hover:text-primary transition-colors">Expériences</a>
                     <a href="#projects" class="text-foreground hover:text-primary transition-colors">Projets</a>
-                    <a href="#education" class="text-foreground hover:text-primary transition-colors">Formations</a>
                     <a href="#contact" class="text-foreground hover:text-primary transition-colors">Contact</a>
                     <button onclick="downloadCV()" class="btn btn-primary">
                         <i data-lucide="file-down" class="w-4 h-4 mr-2"></i>
@@ -100,9 +98,7 @@ tailwind.config = {
                 <div class="flex flex-col space-y-4 pt-4">
                     <a href="#home" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Accueil</a>
                     <a href="#skills" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Compétences</a>
-                    <a href="#experience" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Expériences</a>
                     <a href="#projects" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Projets</a>
-                    <a href="#education" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Formations</a>
                     <a href="#contact" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Contact</a>
                     <button onclick="downloadCV()" class="btn btn-primary self-start">
                         <i data-lucide="file-down" class="w-4 h-4 mr-2"></i>
@@ -362,164 +358,6 @@ tailwind.config = {
             </div>
         </section>
 
-        <!-- Experience Section -->
-        <section id="experience" class="py-20">
-            <div class="container mx-auto px-4">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold text-foreground mb-4">
-                        Expérience Professionnelle
-                    </h2>
-                    <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                        Expérience opérationnelle acquise lors de plusieurs stages en maintenance informatique et support technique.
-                    </p>
-                </div>
-
-                <div class="max-w-4xl mx-auto space-y-8">
-                    <!-- Expérience 1 -->
-                    <div class="card">
-                        <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
-                            <div>
-                                <h3 class="text-xl font-bold text-foreground">Assistant Technicien de maintenance informatique</h3>
-                                    <p>Stage Professionnel dans le cadre du BTS</p>
-                                <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-4 text-muted-foreground">
-                                    <div class="flex items-center gap-1">
-                                        <i data-lucide="building" class="w-4 h-4"></i>
-                                        <span class="font-medium text-primary">Deltawork</span>
-                                    </div>
-                                    <div class="flex items-center gap-1">
-                                        <i data-lucide="map-pin" class="w-4 h-4"></i>
-                                        <span>Le Neubourg, France</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="flex items-center gap-2 text-muted-foreground">
-                                <i data-lucide="calendar" class="w-4 h-4"></i>
-                                <span class="font-medium">Mai 2024</span>
-                            </div>
-                        </div>
-                        
-                        <ul class="space-y-2 mb-4">
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Diagnostiquer un problème matériel sur un composant informatique, comme la mémoire d'un disque</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Personnaliser un ordinateur en fonction des besoins</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Analyser et résoudre un problème courant</span>
-                            </li>
-                        </ul>
-                        
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Maintenance</span>
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Personnalisation</span>
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Analyse</span>
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Réactivité</span>
-                        </div>
-                    </div>
-
-                    <!-- Expérience 2 -->
-                    <div class="card">
-                        <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
-                            <div>
-                                <h3 class="text-xl font-bold text-foreground">Assistant Technicien téléphonie et conseiller client</h3>
-                                    <p>Stage Professionnel dans le cadre du Baccalauréat Professionnel</p>
-                                <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-4 text-muted-foreground">
-                                    <div class="flex items-center gap-1">
-                                        <i data-lucide="building" class="w-4 h-4"></i>
-                                        <span class="font-medium text-primary">Coriolis</span>
-                                    </div>
-                                    <div class="flex items-center gap-1">
-                                        <i data-lucide="map-pin" class="w-4 h-4"></i>
-                                        <span>Le Neubourg, France</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="flex items-center gap-2 text-muted-foreground">
-                                <i data-lucide="calendar" class="w-4 h-4"></i>
-                                <span class="font-medium">Avril 2023</span>
-                            </div>
-                        </div>
-                        
-                        <ul class="space-y-2 mb-4">
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Prêter assistance à un client</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Réaliser le changement de pièce sur un smartphone défectueux</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Effectuer la vente de produits</span>
-                            </li>
-                        </ul>
-                        
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Vente</span>
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Communication</span>
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Conseil</span>
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Assistance</span>
-                        </div>
-                    </div>
-
-                    <!-- Expérience 3 -->
-                    <div class="card">
-                        <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
-                            <div>
-                                <h3 class="text-xl font-bold text-foreground">Assistant Technicien de maintenance informatique</h3>
-                                    <p>Stage Professionnel dans le cadre du Baccalauréat Professionnel</p>
-                                <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-4 text-muted-foreground">
-                                    <div class="flex items-center gap-1">
-                                        <i data-lucide="building" class="w-4 h-4"></i>
-                                        <span class="font-medium text-primary">Diag Informatique</span>
-                                    </div>
-                                    <div class="flex items-center gap-1">
-                                        <i data-lucide="map-pin" class="w-4 h-4"></i>
-                                        <span>Évreux, France</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="flex items-center gap-2 text-muted-foreground">
-                                <i data-lucide="calendar" class="w-4 h-4"></i>
-                                <span class="font-medium">Novembre 2022</span>
-                            </div>
-                        </div>
-                        
-                        <ul class="space-y-2 mb-4">
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Démonter un équipement, installation</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Changer une pièce défectueuse</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Analyser et résoudre un problème complexe</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span>Réaliser une configuration standard sur un ordinateur client</span>
-                            </li>
-                        </ul>
-                        
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Diagnostic</span>
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Rigueur</span>
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Configuration</span>
-                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Montage</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- Projects Section -->
         <section id="projects" class="py-20 bg-muted/20">
             <div class="container mx-auto px-4">
@@ -654,87 +492,6 @@ tailwind.config = {
             </div>
         </section>
 
-        <!-- Education Section -->
-        <section id="education" class="py-20">
-            <div class="container mx-auto px-4">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold text-foreground mb-4">
-                        Formation
-                    </h2>
-                    <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                        Parcours scolaire
-                    </p>
-                </div>
-
-                <div class="max-w-4xl mx-auto">
-                    <!-- Formation scolaire -->
-                    <div class="mb-16">
-                        <h3 class="text-2xl font-bold text-foreground mb-8 flex items-center gap-3">
-                            <i data-lucide="graduation-cap" class="w-8 h-8 text-primary"></i>
-                            Formation scolaire
-                        </h3>
-                        
-                        <div class="space-y-6">
-                            <!-- BTS -->
-                            <div class="card">
-                                <div class="flex flex-col md:flex-row md:items-start md:justify-between">
-                                    <div class="flex-1">
-                                        <h4 class="text-xl font-bold text-foreground mb-2">
-                                            BTS Cybersécurité Informatique et Réseau, Électronique - option A : IR (Informatique et Réseau)
-                                        </h4>
-                                        <div class="flex flex-col gap-2 mb-3">
-                                            <div class="flex items-center gap-2 text-muted-foreground">
-                                                <i data-lucide="building" class="w-4 h-4"></i>
-                                                <span class="font-medium text-primary">Lycée Louis Modeste Leroy</span>
-                                                <span>•</span>
-                                                <span>Évreux, France</span>
-                                            </div>
-                                            <p class="text-sm">
-                                                Spécialisation en sécurité des systèmes d'information, gestion des infrastructures numériques, programmation système et axée sur la cybersécurité.
-                                            </p>
-                                        </div>
-                                    </div>
-                                    <div class="flex items-center gap-2 text-muted-foreground mt-4 md:mt-0">
-                                        <i data-lucide="calendar" class="w-4 h-4"></i>
-                                        <span class="font-medium">2023 - 2025</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Bac -->
-                            <div class="card">
-                                <div class="flex flex-col md:flex-row md:items-start md:justify-between">
-                                    <div class="flex-1">
-                                        <h4 class="text-xl font-bold text-foreground mb-2">
-                                            Baccalauréat Professionnel Systèmes Numériques - Option C RISC (Réseau Informatique et Système Communicant)
-                                        </h4>
-                                        <div class="flex flex-col gap-2 mb-3">
-                                            <div class="flex items-center gap-2 text-muted-foreground">
-                                                <i data-lucide="building" class="w-4 h-4"></i>
-                                                <span class="font-medium text-primary">Lycée Louis Modeste Leroy</span>
-                                                <span>•</span>
-                                                <span>Évreux, France</span>
-                                            </div>
-                                            <p class="text-sm">
-                                                Spécialisation en gestion et maintenance de réseaux informatiques, de communication sécurisée et l'assistance technique.
-                                            </p>
-                                        </div>
-                                        <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium">
-                                            Mention Très Bien
-                                        </span>
-                                    </div>
-                                    <div class="flex items-center gap-2 text-muted-foreground mt-4 md:mt-0">
-                                        <i data-lucide="calendar" class="w-4 h-4"></i>
-                                        <span class="font-medium">2020 - 2023</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- Contact Section -->
         <section id="contact" class="py-20 bg-muted/20">
             <div class="container mx-auto px-4">
@@ -747,8 +504,8 @@ tailwind.config = {
                     </p>
                 </div>
 
-                <div class="max-w-4xl mx-auto">
-                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="max-w-md mx-auto">
+                    <div>
                         <!-- Informations de contact -->
                         <div>
                             <h3 class="text-2xl font-bold text-foreground mb-8">
@@ -795,81 +552,6 @@ tailwind.config = {
                             </div>
                         </div>
 
-                        <!-- Formulaire de contact -->
-                        <div>
-                            <h3 class="text-2xl font-bold text-foreground mb-8">
-                                Envoyez-moi un message 
-                                <p class="text-lg text-muted-foreground max-w-2xl mx-auto">(formulaire pas encore fonctionnel, c'est juste une simulation)</p>
-                            </h3>
-                            
-                            <form onsubmit="handleSubmit(event)" class="space-y-6" id="contact-form">
-                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                    <div>
-                                        <label for="name" class="block text-sm font-medium text-foreground mb-2">
-                                            Nom complet *
-                                        </label>
-                                        <input 
-                                            type="text" 
-                                            id="name" 
-                                            name="name" 
-                                            required
-                                            class="input w-full"
-                                            placeholder="Votre nom"
-                                        />
-                                    </div>
-                                    <div>
-                                        <label for="email" class="block text-sm font-medium text-foreground mb-2">
-                                            Email *
-                                        </label>
-                                        <input 
-                                            type="email" 
-                                            id="email" 
-                                            name="email" 
-                                            required
-                                            class="input w-full"
-                                            placeholder="votre@email.com"
-                                        />
-                                    </div>
-                                </div>
-                                
-                                <div>
-                                    <label for="subject" class="block text-sm font-medium text-foreground mb-2">
-                                        Sujet *
-                                    </label>
-                                    <input 
-                                        type="text" 
-                                        id="subject" 
-                                        name="subject" 
-                                        required
-                                        class="input w-full"
-                                        placeholder="Sujet de votre message"
-                                    />
-                                </div>
-                                
-                                <div>
-                                    <label for="message" class="block text-sm font-medium text-foreground mb-2">
-                                        Message *
-                                    </label>
-                                    <textarea 
-                                        id="message" 
-                                        name="message" 
-                                        required
-                                        rows="6"
-                                        class="textarea w-full"
-                                        placeholder="Décrivez votre projet ou vos besoins..."
-                                    ></textarea>
-                                </div>
-                                
-                                <button 
-                                    type="submit" 
-                                    class="btn btn-primary btn-lg w-full"
-                                    id="submit-btn"
-                                >
-                                    <i data-lucide="send" class="w-5 h-5 mr-2"></i>
-                                    <span id="submit-text">Envoyer le message</span>
-                                </button>
-                            </form>
-                        </div>
                     </div>
                 </div>
             </div>
