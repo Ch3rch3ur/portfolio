@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joris Godard - Portfolio | Administrateur Systèmes & Expert Cybersécurité</title>
+    <meta name="description" content="Portfolio professionnel de Joris Godard, Administrateur Systèmes et Réseaux spécialisé en cybersécurité.">
+    <meta name="keywords" content="administrateur systèmes, cybersécurité, réseaux, linux, windows server, siem, pentest">
+    <meta name="author" content="Joris Godard">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Joris Godard - Cybersécurité & Admin Systèmes">
+    <meta property="og:description" content="Spécialiste en sécurité informatique. Administration Linux/Windows, SIEM, audit sécurité.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🛡️%3C/text%3E%3C/svg%3E">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@0.468.0"></script>
+    <script>
+tailwind.config = {
+            darkMode: ['class'],
+            theme: {
+                extend: {
+                    colors: {
+                        border: "hsl(var(--border))",
+                        input: "hsl(var(--input))",
+                        ring: "hsl(var(--ring))",
+                        background: "hsl(var(--background))",
+                        foreground: "hsl(var(--foreground))",
+                        primary: {
+                            DEFAULT: "hsl(var(--primary))",
+                            foreground: "hsl(var(--primary-foreground))",
+                        },
+                        secondary: {
+                            DEFAULT: "hsl(var(--secondary))",
+                            foreground: "hsl(var(--secondary-foreground))",
+                        },
+                        destructive: {
+                            DEFAULT: "hsl(var(--destructive))",
+                            foreground: "hsl(var(--destructive-foreground))",
+                        },
+                        muted: {
+                            DEFAULT: "hsl(var(--muted))",
+                            foreground: "hsl(var(--muted-foreground))",
+                        },
+                        accent: {
+                            DEFAULT: "hsl(var(--accent))",
+                            foreground: "hsl(var(--accent-foreground))",
+                        },
+                        popover: {
+                            DEFAULT: "hsl(var(--popover))",
+                            foreground: "hsl(var(--popover-foreground))",
+                        },
+                        card: {
+                            DEFAULT: "hsl(var(--card))",
+                            foreground: "hsl(var(--card-foreground))",
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-background text-foreground smooth-scroll">
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-background/95 backdrop-blur border-b border-border z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-xl font-bold text-primary"></div>
+                
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center space-x-8" id="desktop-menu">
+                    <a href="#home" class="text-foreground hover:text-primary transition-colors">Accueil</a>
+                    <a href="#skills" class="text-foreground hover:text-primary transition-colors">Compétences</a>
+                    <a href="#experience" class="text-foreground hover:text-primary transition-colors">Expériences</a>
+                    <a href="#projects" class="text-foreground hover:text-primary transition-colors">Projets</a>
+                    <a href="#education" class="text-foreground hover:text-primary transition-colors">Formations</a>
+                    <a href="#contact" class="text-foreground hover:text-primary transition-colors">Contact</a>
+                    <button onclick="downloadCV()" class="btn btn-primary">
+                        <i data-lucide="file-down" class="w-4 h-4 mr-2"></i>
+                        CV PDF
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden" onclick="toggleMobileMenu()">
+                    <i data-lucide="menu" class="w-6 h-6" id="menu-icon"></i>
+                    <i data-lucide="x" class="w-6 h-6 hidden" id="close-icon"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <nav class="mobile-menu md:hidden mt-4 pb-4 border-t border-border" id="mobile-menu">
+                <div class="flex flex-col space-y-4 pt-4">
+                    <a href="#home" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Accueil</a>
+                    <a href="#skills" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Compétences</a>
+                    <a href="#experience" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Expériences</a>
+                    <a href="#projects" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Projets</a>
+                    <a href="#education" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Formations</a>
+                    <a href="#contact" class="text-foreground hover:text-primary transition-colors" onclick="closeMobileMenu()">Contact</a>
+                    <button onclick="downloadCV()" class="btn btn-primary self-start">
+                        <i data-lucide="file-down" class="w-4 h-4 mr-2"></i>
+                        CV PDF
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center pt-20">
+            <div class="container mx-auto px-4 text-center">
+                <div class="max-w-4xl mx-auto">
+                    <!-- Photo professionnelle -->
+                    <div class="mb-8">
+                        <div class="w-48 h-48 mx-auto rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center mb-6">
+                            <i data-lucide="shield" class="w-24 h-24 text-primary-foreground"></i>
+                        </div>
+                    </div>
+
+                    <!-- Nom et titre -->
+                    <h1 class="text-5xl font-bold text-foreground mb-4">
+                        Joris Godard
+                    </h1>
+                    <h2 class="text-2xl text-primary font-semibold mb-6">
+                        Administrateur Systèmes & Réseaux
+                    </h2>
+
+                    <!-- Accroche forte -->
+                    <p class="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed">
+                        "Construire l'avenir de vos infrastructures IT avec un esprit curieux, une base technique solide, et une volonté constante d'apprendre."
+                    </p>
+
+                    <!-- Boutons d'action -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="#contact" class="btn btn-primary btn-lg">
+                            <i data-lucide="mail" class="w-5 h-5 mr-2"></i>
+                            Me contacter
+                        </a>
+                        <a href="https://linkedin.com/in/joris-godard-ba85b1350/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+                            <i data-lucide="linkedin" class="w-5 h-5 mr-2"></i>
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 bg-muted/20">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-foreground mb-4">
+                        Compétences Techniques
+                    </h2>
+                    <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+                        Solide formation en administration systèmes, sécurité informatique et gestion d'infrastructures, avec une forte volonté de mettre mes compétences en pratique dans un environnement professionnel exigeant.
+                    </p>
+                </div>
+
+                <!-- Grille de compétences -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                    <!-- Administration Systèmes -->
+                    <div class="card h-full">
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold text-primary flex items-center gap-3">
+                                <i data-lucide="server" class="w-6 h-6"></i>
+                                Administration Systèmes
+                            </h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Administration Linux (Ubuntu, Kali-Linux)</span>
+                                    <span class="text-sm text-muted-foreground">65%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 65%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Automatisation & Scripting</span>
+                                    <span class="text-sm text-muted-foreground">60%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 60%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Virtualisation avec VirtualBox & VMware</span>
+                                    <span class="text-sm text-muted-foreground">50%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 50%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Docker</span>
+                                    <span class="text-sm text-muted-foreground">En cours</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cybersécurité -->
+                    <div class="card h-full">
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold text-primary flex items-center gap-3">
+                                <i data-lucide="shield" class="w-6 h-6"></i>
+                                Cybersécurité
+                            </h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Pentesting (Nmap & Wireshark)</span>
+                                    <span class="text-sm text-muted-foreground">63%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 63%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Segmentation réseau (VLAN)</span>
+                                    <span class="text-sm text-muted-foreground">68%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 68%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Durcissement des postes (Windows & Linux)</span>
+                                    <span class="text-sm text-muted-foreground">70%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Notion de sécurité dans les développements</span>
+                                    <span class="text-sm text-muted-foreground">57%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 57%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Réseaux & Infrastructure -->
+                    <div class="card h-full">
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold text-primary flex items-center gap-3">
+                                <i data-lucide="network" class="w-6 h-6"></i>
+                                Réseaux & Infrastructure
+                            </h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Maîtrise des bases du modèle OSI et des protocoles TCP/IP</span>
+                                    <span class="text-sm text-muted-foreground">73%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 73%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Configuration de base de switchs et routeurs (Virtuel & Réelle)</span>
+                                    <span class="text-sm text-muted-foreground">70%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">VPN Wireguard & Firewall UFW</span>
+                                    <span class="text-sm text-muted-foreground">67%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 67%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Utilisation des outils de diagnostic réseau</span>
+                                    <span class="text-sm text-muted-foreground">71%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 71%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Base de données -->
+                    <div class="card h-full">
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold text-primary flex items-center gap-3">
+                                <i data-lucide="database" class="w-6 h-6"></i>
+                                Base de données
+                            </h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Base de données relationnelles MySQL</span>
+                                    <span class="text-sm text-muted-foreground">55%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 55%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Utilisation de JPA / JPQL dans un projet Java avec Maven</span>
+                                    <span class="text-sm text-muted-foreground">63%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 63%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Connexion de BDD à une application via ORM</span>
+                                    <span class="text-sm text-muted-foreground">61%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 61%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-sm font-medium">Requêtes SQL simples / relations (Join, Where)</span>
+                                    <span class="text-sm text-muted-foreground">51%</span>
+                                </div>
+                                <div class="progress-bar h-2">
+                                    <div class="progress-fill" style="width: 51%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-20">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-foreground mb-4">
+                        Expérience Professionnelle
+                    </h2>
+                    <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+                        Expérience opérationnelle acquise lors de plusieurs stages en maintenance informatique et support technique.
+                    </p>
+                </div>
+
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <!-- Expérience 1 -->
+                    <div class="card">
+                        <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-foreground">Assistant Technicien de maintenance informatique</h3>
+                                    <p>Stage Professionnel dans le cadre du BTS</p>
+                                <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-4 text-muted-foreground">
+                                    <div class="flex items-center gap-1">
+                                        <i data-lucide="building" class="w-4 h-4"></i>
+                                        <span class="font-medium text-primary">Deltawork</span>
+                                    </div>
+                                    <div class="flex items-center gap-1">
+                                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                        <span>Le Neubourg, France</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 text-muted-foreground">
+                                <i data-lucide="calendar" class="w-4 h-4"></i>
+                                <span class="font-medium">Mai 2024</span>
+                            </div>
+                        </div>
+                        
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Diagnostiquer un problème matériel sur un composant informatique, comme la mémoire d'un disque</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Personnaliser un ordinateur en fonction des besoins</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Analyser et résoudre un problème courant</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Maintenance</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Personnalisation</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Analyse</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Réactivité</span>
+                        </div>
+                    </div>
+
+                    <!-- Expérience 2 -->
+                    <div class="card">
+                        <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-foreground">Assistant Technicien téléphonie et conseiller client</h3>
+                                    <p>Stage Professionnel dans le cadre du Baccalauréat Professionnel</p>
+                                <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-4 text-muted-foreground">
+                                    <div class="flex items-center gap-1">
+                                        <i data-lucide="building" class="w-4 h-4"></i>
+                                        <span class="font-medium text-primary">Coriolis</span>
+                                    </div>
+                                    <div class="flex items-center gap-1">
+                                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                        <span>Le Neubourg, France</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 text-muted-foreground">
+                                <i data-lucide="calendar" class="w-4 h-4"></i>
+                                <span class="font-medium">Avril 2023</span>
+                            </div>
+                        </div>
+                        
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Prêter assistance à un client</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Réaliser le changement de pièce sur un smartphone défectueux</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Effectuer la vente de produits</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Vente</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Communication</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Conseil</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Assistance</span>
+                        </div>
+                    </div>
+
+                    <!-- Expérience 3 -->
+                    <div class="card">
+                        <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-foreground">Assistant Technicien de maintenance informatique</h3>
+                                    <p>Stage Professionnel dans le cadre du Baccalauréat Professionnel</p>
+                                <div class="flex flex-col md:flex-row md:items-center gap-2 md:gap-4 text-muted-foreground">
+                                    <div class="flex items-center gap-1">
+                                        <i data-lucide="building" class="w-4 h-4"></i>
+                                        <span class="font-medium text-primary">Diag Informatique</span>
+                                    </div>
+                                    <div class="flex items-center gap-1">
+                                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                        <span>Évreux, France</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 text-muted-foreground">
+                                <i data-lucide="calendar" class="w-4 h-4"></i>
+                                <span class="font-medium">Novembre 2022</span>
+                            </div>
+                        </div>
+                        
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Démonter un équipement, installation</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Changer une pièce défectueuse</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Analyser et résoudre un problème complexe</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span>Réaliser une configuration standard sur un ordinateur client</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Diagnostic</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Rigueur</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Configuration</span>
+                            <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Montage</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-muted/20">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-foreground mb-4">
+                        Projets Réalisés
+                    </h2>
+                    <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+                        Découvrez quelques-uns des projets d'infrastructure et de sécurité que j'ai menés avec succès.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Projet 1 -->
+                    <div class="card h-full">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="shield" class="w-24 h-24 text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-foreground mb-4">Installation & Configuration d'un VPN</h3>
+                        <p class="text-muted-foreground mb-4">
+                            Conception et déploiement d'un VPN pour un particulier, afin qu'il puisse se connecter à Internet en toute sécurité, via des réseaux Wifi public lors de ses déplacements.
+                        </p>
+                        
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Configuration du serveur et des clients VPN</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Sécurisation des connexions</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Choix du protocole VPN et de l'infrastructure</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">UFW</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Bash</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Linux</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Surveillance et journalisation (logs VPN)</span>
+                        </div>
+                        
+                        <div class="flex items-center justify-between text-sm text-muted-foreground">
+                            <span><strong>Rôle:</strong> Responsable de la Configuration VPN</span>
+                            <span><strong>Durée:</strong> 2 semaines</span>
+                        </div>
+                    </div>
+
+                    <!-- Projet 2 -->
+                    <div class="card h-full">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="database" class="w-24 h-24 text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-foreground mb-4"><a href='https://github.com/Ch3rch3ur/Projet-BTS' target='_blank' rel='noopener noreferrer'>Gestion de l'eau Pluviale en Java</a></h3>
+                        <p class="text-muted-foreground mb-4">
+                            Développement d’un système de supervision d’une cuve d’eau pluviale, avec affichage en temps réel des données via une interface Web et une application Android (Projet BTS).
+                        </p>
+                        
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Création de la BDD (MySQL)</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Réalisation de la couche métier (règles de fonctionnement)</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Réalisation de la couche ORM</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Test unitaire, scénario de peuplement de la base</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Java</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">POO</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Gestion de la BDD</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Sécurité des données</span>
+                        </div>
+                        
+                        <div class="flex items-center justify-between text-sm text-muted-foreground">
+                            <span><strong>Rôle:</strong> Référent base de données et développeur back-end</span>
+                            <span><strong>Durée:</strong> 150 heures (≈ 7 jours)</span>
+                        </div>
+                    </div>
+
+                    <!-- Projet 3 -->
+                    <div class="card h-full">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="server" class="w-24 h-24 text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-foreground mb-4">Installation & Configuration d'un site Web vitrine</h3>
+                        <p class="text-muted-foreground mb-4">
+                            Configuration d'un serveur web, dans le but d'y mettre un portfolio.
+                        </p>
+                        
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Installation et Configuration du serveur</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Gestion du nom de domaine</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Sécurisation du service (SSL)</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Apache</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">SSL</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">DNS</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Déploiement Web</span>
+                        </div>
+                        
+                        <div class="flex items-center justify-between text-sm text-muted-foreground">
+                            <span><strong>Rôle:</strong> Administrateur systèmes et réseaux</span>
+                            <span><strong>Durée:</strong> 1 semaine</span>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-20">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-foreground mb-4">
+                        Formation
+                    </h2>
+                    <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+                        Parcours scolaire
+                    </p>
+                </div>
+
+                <div class="max-w-4xl mx-auto">
+                    <!-- Formation scolaire -->
+                    <div class="mb-16">
+                        <h3 class="text-2xl font-bold text-foreground mb-8 flex items-center gap-3">
+                            <i data-lucide="graduation-cap" class="w-8 h-8 text-primary"></i>
+                            Formation scolaire
+                        </h3>
+                        
+                        <div class="space-y-6">
+                            <!-- BTS -->
+                            <div class="card">
+                                <div class="flex flex-col md:flex-row md:items-start md:justify-between">
+                                    <div class="flex-1">
+                                        <h4 class="text-xl font-bold text-foreground mb-2">
+                                            BTS Cybersécurité Informatique et Réseau, Électronique - option A : IR (Informatique et Réseau)
+                                        </h4>
+                                        <div class="flex flex-col gap-2 mb-3">
+                                            <div class="flex items-center gap-2 text-muted-foreground">
+                                                <i data-lucide="building" class="w-4 h-4"></i>
+                                                <span class="font-medium text-primary">Lycée Louis Modeste Leroy</span>
+                                                <span>•</span>
+                                                <span>Évreux, France</span>
+                                            </div>
+                                            <p class="text-sm">
+                                                Spécialisation en sécurité des systèmes d'information, gestion des infrastructures numériques, programmation système et axée sur la cybersécurité.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-2 text-muted-foreground mt-4 md:mt-0">
+                                        <i data-lucide="calendar" class="w-4 h-4"></i>
+                                        <span class="font-medium">2023 - 2025</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bac -->
+                            <div class="card">
+                                <div class="flex flex-col md:flex-row md:items-start md:justify-between">
+                                    <div class="flex-1">
+                                        <h4 class="text-xl font-bold text-foreground mb-2">
+                                            Baccalauréat Professionnel Systèmes Numériques - Option C RISC (Réseau Informatique et Système Communicant)
+                                        </h4>
+                                        <div class="flex flex-col gap-2 mb-3">
+                                            <div class="flex items-center gap-2 text-muted-foreground">
+                                                <i data-lucide="building" class="w-4 h-4"></i>
+                                                <span class="font-medium text-primary">Lycée Louis Modeste Leroy</span>
+                                                <span>•</span>
+                                                <span>Évreux, France</span>
+                                            </div>
+                                            <p class="text-sm">
+                                                Spécialisation en gestion et maintenance de réseaux informatiques, de communication sécurisée et l'assistance technique.
+                                            </p>
+                                        </div>
+                                        <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium">
+                                            Mention Très Bien
+                                        </span>
+                                    </div>
+                                    <div class="flex items-center gap-2 text-muted-foreground mt-4 md:mt-0">
+                                        <i data-lucide="calendar" class="w-4 h-4"></i>
+                                        <span class="font-medium">2020 - 2023</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-muted/20">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-foreground mb-4">
+                        Contact
+                    </h2>
+                    <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+                        Intéressé par mes services ? N'hésitez pas à me contacter pour discuter de vos projets d'infrastructure et de sécurité.
+                    </p>
+                </div>
+
+                <div class="max-w-4xl mx-auto">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                        <!-- Informations de contact -->
+                        <div>
+                            <h3 class="text-2xl font-bold text-foreground mb-8">
+                                Informations de contact
+                            </h3>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                        <i data-lucide="mail" class="w-6 h-6 text-primary"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-foreground">Email</h4>
+                                        <a href="mailto:joris.godard@outlook.fr"
+                                           class="text-muted-foreground">jorisgodard@example.com
+                                        </a>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                        <i data-lucide="linkedin" class="w-6 h-6 text-primary"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-foreground">LinkedIn</h4>
+                                        <a href="https://linkedin.com/in/joris-godard-ba85b1350/" 
+                                           class="text-primary hover:underline"
+                                           target="_blank" 
+                                           rel="noopener noreferrer">
+                                            /in/joris-godard
+                                        </a>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                        <i data-lucide="map-pin" class="w-6 h-6 text-primary"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-foreground">Localisation</h4>
+                                        <p class="text-muted-foreground">Paris, France</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Formulaire de contact -->
+                        <div>
+                            <h3 class="text-2xl font-bold text-foreground mb-8">
+                                Envoyez-moi un message 
+                                <p class="text-lg text-muted-foreground max-w-2xl mx-auto">(formulaire pas encore fonctionnel, c'est juste une simulation)</p>
+                            </h3>
+                            
+                            <form onsubmit="handleSubmit(event)" class="space-y-6" id="contact-form">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="name" class="block text-sm font-medium text-foreground mb-2">
+                                            Nom complet *
+                                        </label>
+                                        <input 
+                                            type="text" 
+                                            id="name" 
+                                            name="name" 
+                                            required
+                                            class="input w-full"
+                                            placeholder="Votre nom"
+                                        />
+                                    </div>
+                                    <div>
+                                        <label for="email" class="block text-sm font-medium text-foreground mb-2">
+                                            Email *
+                                        </label>
+                                        <input 
+                                            type="email" 
+                                            id="email" 
+                                            name="email" 
+                                            required
+                                            class="input w-full"
+                                            placeholder="votre@email.com"
+                                        />
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <label for="subject" class="block text-sm font-medium text-foreground mb-2">
+                                        Sujet *
+                                    </label>
+                                    <input 
+                                        type="text" 
+                                        id="subject" 
+                                        name="subject" 
+                                        required
+                                        class="input w-full"
+                                        placeholder="Sujet de votre message"
+                                    />
+                                </div>
+                                
+                                <div>
+                                    <label for="message" class="block text-sm font-medium text-foreground mb-2">
+                                        Message *
+                                    </label>
+                                    <textarea 
+                                        id="message" 
+                                        name="message" 
+                                        required
+                                        rows="6"
+                                        class="textarea w-full"
+                                        placeholder="Décrivez votre projet ou vos besoins..."
+                                    ></textarea>
+                                </div>
+                                
+                                <button 
+                                    type="submit" 
+                                    class="btn btn-primary btn-lg w-full"
+                                    id="submit-btn"
+                                >
+                                    <i data-lucide="send" class="w-5 h-5 mr-2"></i>
+                                    <span id="submit-text">Envoyer le message</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-border">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="text-center md:text-left mb-4 md:mb-0">
+                    <p class="text-muted-foreground">
+                        © 2025 Joris Godard. Portfolio professionnel.
+                    </p>
+                </div>
+                
+                <div class="flex items-center gap-4">
+                    <a href="mailto:jorisgodard@outlook.fr" 
+                       class="text-muted-foreground hover:text-primary transition-colors"
+                       aria-label="Envoyer un email">
+                        <i data-lucide="mail" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/joris-godard-ba85b1350/" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="text-muted-foreground hover:text-primary transition-colors"
+                       aria-label="Profil LinkedIn">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <button onclick="scrollToTop()" 
+                            class="text-muted-foreground hover:text-primary transition-colors"
+                            aria-label="Retour en haut">
+                        <i data-lucide="arrow-up" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="text-center mt-6 pt-6 border-t border-border">
+                <p class="text-sm text-muted-foreground flex items-center justify-center gap-1">
+                    Fait avec <i data-lucide="heart" class="w-4 h-4 text-red-500"></i> pour la cybersécurité
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    
+    <script src="script.js"></script>
+</body>
+</html>
