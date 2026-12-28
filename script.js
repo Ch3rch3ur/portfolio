@@ -54,34 +54,6 @@
 }
 
 
-        // Form submission
-        function handleSubmit(event) {
-            event.preventDefault();
-            
-            const submitBtn = document.getElementById('submit-btn');
-            const submitText = document.getElementById('submit-text');
-            const form = document.getElementById('contact-form');
-            
-            // Disable button and show loading state
-            submitBtn.disabled = true;
-            submitText.textContent = 'Envoi en cours...';
-            submitBtn.classList.add('opacity-50', 'cursor-not-allowed');
-            
-            // Simulate form submission
-            setTimeout(() => {
-                // Show success message
-                alert('Message envoyé avec succès ! Merci pour votre message. Je vous répondrai dans les plus brefs délais.');
-                
-                // Reset form
-                form.reset();
-                
-                // Reset button
-                submitBtn.disabled = false;
-                submitText.textContent = 'Envoyer le message';
-                submitBtn.classList.remove('opacity-50', 'cursor-not-allowed');
-            }, 2000);
-        }
-
         // Scroll to top functionality
         function scrollToTop() {
             window.scrollTo({
