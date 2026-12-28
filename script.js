@@ -36,24 +36,6 @@
             });
         });
 
-        // Download CV functionality
-        function downloadCV() {
-    fetch('Cv.pdf')
-        .then(response => response.blob())
-        .then(blob => {
-            const url = URL.createObjectURL(blob);
-            const link = document.createElement('a');
-            link.href = url;
-            link.download = 'Cv-Joris-Godard.pdf';
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
-            URL.revokeObjectURL(url);
-        })
-        .catch(err => console.error('Erreur de téléchargement:', err));
-}
-
-
         // Scroll to top functionality
         function scrollToTop() {
             window.scrollTo({
