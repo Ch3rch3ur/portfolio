@@ -157,3 +157,20 @@
 .btn2:focus-visible {
     background-color: #1e3a8a;
 }
+
+/* Cartes projets : boutons alignés en bas */
+.project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-footer {
+    margin-top: auto;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.project-footer .btns {
+    flex-basis: 100%;
+    justify-content: center;
+}
