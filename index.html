@@ -358,19 +358,191 @@ tailwind.config = {
                         Projets Réalisés
                     </h2>
                     <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-                        Découvrez quelques-uns des projets d'infrastructure et de sécurité que j'ai menés avec succès.
+                        Découvrez quelques-uns des projets d'infrastructure et de sécurité que j'ai menés avec succès.</a>
                     </p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <!-- Projet 1 -->
+                    <!-- Projet 1 - GLPI ITSM -->
+                    <div class="card h-full">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="ticket" class="w-24 h-24 text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-foreground mb-4">Plateforme ITSM avec authentification Active Directory (GLPI)</h3>
+                        <p class="text-muted-foreground mb-4">
+                            Déploiement et exploitation d'un outil de gestion des incidents reproduisant un service support N1/N2 en conditions réelles, avec authentification centralisée via Active Directory.
+                        </p>
+                        
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Intégration LDAP/AD avec synchronisation automatique de 10 comptes utilisateurs</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Traitement de 20 tickets : qualification, diagnostic, résolution, documentation</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Mise en place de règles métier, catégorisation automatique et base de connaissances N1</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Résolution d'incidents techniques : problèmes LDAP, compatibilité PHP, gestion disque</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Support N1/N2</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">GLPI & ITSM</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Active Directory et Linux (Debian)</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Diagnostic réseau</span>
+                        </div>
+                        
+                        <div class="flex items-center justify-between text-sm text-muted-foreground">
+                            <span><strong>Rôle:</strong> Administrateur ITSM & Support</span>
+                            <span><strong>Durée:</strong> 2 semaines</span>
+                            <div class="btns">
+                                <a href="https://github.com/Ch3rch3ur/Projets-personnelles/tree/main/Projet-GLPI" class="btn2"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 2 - Active Directory pour Linux -->
+                    <div class="card h-full">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="server" class="w-24 h-24 text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-foreground mb-4">Active Directory Windows pour gestion centralisée Linux</h3>
+                        <p class="text-muted-foreground mb-4">
+                            Conception et déploiement d'un Active Directory sous Windows Server 2022 pour gérer les utilisateurs et groupes Linux, permettant une authentification centralisée et un contrôle des droit sudo.
+                        </p>
+                        
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Création et configuration d'un domaine Active Directory sous Windows Server 2022</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Gestion des utilisateurs et groupes, avec séparation des utilisateurs normaux et des administrateurs Linux</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Intégration des machines Linux au domaine via SSSD, PAM et Kerberos</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Attribution des droits sudo uniquement au groupe administrateurs du domaine</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Linux Administration</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Windows Server AD</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Kerberos & SSSD</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Gestion des droits et sécurité</span>
+                        </div>
+                        
+                        <div class="flex items-center justify-between text-sm text-muted-foreground">
+                            <span><strong>Rôle:</strong> Administrateur systèmes et réseaux</span>
+                            <span><strong>Durée:</strong> 2 semaines</span>
+                            <div class="btns">
+                                <a href="https://github.com/Ch3rch3ur/Projets-personnelles/tree/main/Projet-ActiveDirectory-Debian" class="btn2"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 3 - VirtuLab Infrastructure -->
+                    <div class="card h-full">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="network" class="w-24 h-24 text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-foreground mb-4">VirtuLab : Infrastructure Hybride Linux/Windows sous VirtualBox</h3>
+                        <p class="text-muted-foreground mb-4">
+                            Création d'un home lab virtualisé sous Linux avec VirtualBox, combinant une machine Debian et un serveur Windows. <br>L'ojectif est de simuler un réseau virtuel multi-OS pour tester des configurations et des services dans un environnement isolé et maîtrisé.
+                        </p>
+                        
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Installation et Configuration de la machine Linux comme hôte de virtualisation</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Déploiement d'une machine Debian et d'un serveur Windows</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Mise en place d'un réseau virtuel sécurisé entre les machines</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Administration système multi-OS</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Virtualisation (VirtualBox)</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Configuration Réseau & Gestion d'accès</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Sécurité des infrastructures</span>
+                        </div>
+                        
+                        <div class="flex items-center justify-between text-sm text-muted-foreground">
+                            <span><strong>Rôle:</strong> Administrateur systèmes et réseaux</span>
+                            <span><strong>Durée:</strong> 2 semaines</span>
+                            <div class="btns">
+                                <a href="https://github.com/Ch3rch3ur/Projets-personnelles/tree/main/Projet-Homelab-pfSense" class="btn2"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 4 - Site Web vitrine -->
+                    <div class="card h-full">
+                        <div class="flex justify-center mb-6">
+                            <i data-lucide="server" class="w-24 h-24 text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-foreground mb-4">Installation & Configuration d'un site Web vitrine</h3>
+                        <p class="text-muted-foreground mb-4">
+                            Configuration d'un serveur web, dans le but d'y mettre un portfolio.
+                        </p>
+                        
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Installation et Configuration du serveur</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Gestion du nom de domaines</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                                <span class="text-sm">Sécurisation du service (SSL)</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Administration serveur</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Sécurité web</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Réseau & DNS</span>
+                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Gestion de contenu web</span>
+                        </div>
+                        
+                        <div class="flex items-center justify-between text-sm text-muted-foreground">
+                            <span><strong>Rôle:</strong> Administrateur systèmes et réseaux</span>
+                            <span><strong>Durée:</strong> 2 semaines</span>
+                            <div class="btns">
+                                <a href="https://github.com/Ch3rch3ur/Projets-personnelles/tree/main/Projet-Serveur-Web-Apache" class="btn2"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 5 - VPN WireGuard -->
                     <div class="card h-full">
                         <div class="flex justify-center mb-6">
                             <i data-lucide="shield" class="w-24 h-24 text-primary"></i>
                         </div>
                         <h3 class="text-xl font-bold text-foreground mb-4">VPN personnel sécurisé pour connexions Internet sécurisée</h3>
                         <p class="text-muted-foreground mb-4">
-                            Conception et déploiement d'un VPN personnel permettant à un utilisateur de se connecter à Internet en tout sécurité, notamment sur des réseaux Wifi public lors de déplacements.
+                            Conception et déploiement d'un VPN personnel permettant à un utilisateur de se connecter à Internet en tout sécurité, notamment sur des réseaux Wi-Fi publics lors de déplacements.
                         </p>
                         
                         <ul class="space-y-2 mb-6">
@@ -380,7 +552,7 @@ tailwind.config = {
                             </li>
                             <li class="flex items-start gap-2">
                                 <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span class="text-sm">Sécurisation des connexions et gestion des clés</span>
+                                <span class="text-sm">Sécurisation des connexions et gestions des clés</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
@@ -397,18 +569,21 @@ tailwind.config = {
                         
                         <div class="flex items-center justify-between text-sm text-muted-foreground">
                             <span><strong>Rôle:</strong> Responsable de la Configuration VPN</span>
-                            <span><strong>Durée:</strong> 2 semaines</span>
+                            <span><strong>Durée:</strong> 1 semaines</span>
+                            <div class="btns">
+                                <a href="https://github.com/Ch3rch3ur/Projets-personnelles/tree/main/Projet-VPN-WireGuard" class="btn2"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Projet 2 -->
+                    <!-- Projet 6 - Gestion eau pluviale Java -->
                     <div class="card h-full">
                         <div class="flex justify-center mb-6">
                             <i data-lucide="database" class="w-24 h-24 text-primary"></i>
                         </div>
-                        <h3 class="text-xl font-bold text-foreground mb-4"><a href='https://github.com/Ch3rch3ur/Projet-BTS' target='_blank' rel='noopener noreferrer'>Gestion de l'eau Pluviale en Java</a></h3>
+                        <h3 class="text-xl font-bold text-foreground mb-4"><a href='https://github.com/Ch3rch3ur/Projet-BTS' target='_blank'>Gestion de l'eau Pluviale en Java</a></h3>
                         <p class="text-muted-foreground mb-4">
-                            Développement d’un système de supervision d’une cuve d’eau pluviale, avec affichage en temps réel des données via une interface Web et une application Android (Projet BTS).
+                            Développement d'un système de supervision d'une cuve d'eau pluviale, avec affichage en temps réel des données via une interface Web et une application Android (Projet BTS).
                         </p>
                         
                         <ul class="space-y-2 mb-6">
@@ -418,7 +593,7 @@ tailwind.config = {
                             </li>
                             <li class="flex items-start gap-2">
                                 <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span class="text-sm">Réalisation de la couche métier (règles de fonctionnement)</span>
+                                <span class="text-sm">Réalisation de la couche métier (régles de fonctionnement)</span>
                             </li>
                             <li class="flex items-start gap-2">
                                 <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
@@ -440,47 +615,14 @@ tailwind.config = {
                         <div class="flex items-center justify-between text-sm text-muted-foreground">
                             <span><strong>Rôle:</strong> Référent base de données et développeur back-end</span>
                             <span><strong>Durée:</strong> 150 heures (≈ 7 jours)</span>
+                            <div class="btns">
+                                <a href="https://github.com/Ch3rch3ur/Projet-BTS" class="btn2"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Projet 3 -->
-                    <div class="card h-full">
-                        <div class="flex justify-center mb-6">
-                            <i data-lucide="server" class="w-24 h-24 text-primary"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-foreground mb-4">Installation & Configuration d'un site Web vitrine</h3>
-                        <p class="text-muted-foreground mb-4">
-                            Configuration d'un serveur web, dans le but d'y mettre un portfolio.
-                        </p>
-                        
-                        <ul class="space-y-2 mb-6">
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span class="text-sm">Installation et Configuration du serveur</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span class="text-sm">Gestion du nom de domaine</span>
-                            </li>
-                            <li class="flex items-start gap-2">
-                                <div class="w-1.5 h-1.5 bg-primary rounded-full mt-2 flex-shrink-0"></div>
-                                <span class="text-sm">Sécurisation du service (SSL)</span>
-                            </li>
-                        </ul>
-                        
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Administration serveur</span>
-                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Sécurité Web</span>
-                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Réseau & DNS</span>
-                            <span class="px-2 py-1 bg-primary/10 text-primary rounded text-xs">Gestion de contenu Web</span>
-                        </div>
-                        
-                        <div class="flex items-center justify-between text-sm text-muted-foreground">
-                            <span><strong>Rôle:</strong> Administrateur systèmes et réseaux</span>
-                            <span><strong>Durée:</strong> 2 semaine</span>
-                        </div>
                     </div>
-                    </div>
+                </div>
             </div>
         </section>
 
